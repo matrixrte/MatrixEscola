@@ -1,0 +1,6 @@
+{
+  "name": "SigeEscolar — Gestão e Lotação Escolar",
+  "description": "Sistema de Diretor Escolar com controle de acessos, cadastro de disciplinas, turmas, professores, lotação por limite de regência, consultas integradas e relatórios em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
